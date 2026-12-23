@@ -15,3 +15,9 @@ int main(){
     return 0;
 }
 
+// output:
+
+// enter age :25 it is greater than 18 
+// you can vote
+// enter age :17 it is less than 18
+// you can't vote

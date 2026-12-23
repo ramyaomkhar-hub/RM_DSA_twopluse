@@ -18,5 +18,7 @@ int main(){
 
 // output:
 
-// enter number:2,4,6,8,10
+//  case 1:-enter number:2,4,6,8,10
 // even
+//  case 2:-enter number:1,3,6,9
+//  odd
